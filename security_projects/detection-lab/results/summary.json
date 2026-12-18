@@ -1,0 +1,11 @@
+{
+  "events": 19,
+  "rules": 4,
+  "alerts": 4,
+  "alerts_by_rule": {
+    "Password Spraying Across Accounts": 1,
+    "Privileged Login From New Country": 1,
+    "Repeated Authentication Failures": 1,
+    "Successful Login After Failures": 1
+  }
+}

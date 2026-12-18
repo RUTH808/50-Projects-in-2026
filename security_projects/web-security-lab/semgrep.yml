@@ -1,0 +1,10 @@
+rules:
+  - id: local-sql-string-interpolation
+    languages: [python]
+    severity: ERROR
+    message: SQL query built with an f-string; use parameterized placeholders.
+    patterns:
+      - pattern: $DB.execute(f"...")
+    metadata:
+      category: security
+      cwe: CWE-89

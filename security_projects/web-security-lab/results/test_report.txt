@@ -1,0 +1,9 @@
+test_fixed_headers_and_unknown_route (test_app.WebSecurityTests.test_fixed_headers_and_unknown_route) ... ok
+test_normal_login_works_both_modes (test_app.WebSecurityTests.test_normal_login_works_both_modes) ... ok
+test_reflected_markup_escaped_in_fixed_mode (test_app.WebSecurityTests.test_reflected_markup_escaped_in_fixed_mode) ... ok
+test_sql_injection_bypass_only_vulnerable (test_app.WebSecurityTests.test_sql_injection_bypass_only_vulnerable) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.548s
+
+OK

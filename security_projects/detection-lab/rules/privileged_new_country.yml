@@ -1,0 +1,16 @@
+title: Privileged Login From New Country
+id: 151dd110-f4e2-46b7-9f44-c44aef9bb207
+status: experimental
+description: Privileged account logs in from a country absent from its prior successful logins in this dataset.
+logsource:
+  category: authentication
+detection:
+  selection:
+    action: login_success
+    privileged: true
+  condition: selection
+x_correlation:
+  type: privileged_new_country
+tags:
+  - attack.t1078
+level: medium

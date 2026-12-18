@@ -1,0 +1,17 @@
+title: Repeated Authentication Failures
+id: fd49e1a4-2be5-4a28-9ead-5d84f3f81a22
+status: experimental
+description: One account has at least five failures from one source in ten minutes.
+logsource:
+  category: authentication
+detection:
+  selection:
+    action: login_failure
+  condition: selection
+  timeframe: 10m
+x_correlation:
+  type: failures_by_user_ip
+  threshold: 5
+tags:
+  - attack.t1110
+level: medium

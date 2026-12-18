@@ -1,0 +1,21 @@
+# Optional passive scan only; start fixed mode locally first.
+env:
+  contexts:
+    - name: Local Lab
+      urls:
+        - http://127.0.0.1:8080
+      includePaths:
+        - http://127.0.0.1:8080/.*
+jobs:
+  - type: spider
+    parameters:
+      context: Local Lab
+      maxDuration: 1
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-html
+      reportDir: results
+      reportFile: zap-report.html

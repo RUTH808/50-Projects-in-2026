@@ -1,0 +1,21 @@
+name: Security labs
+on:
+  push:
+    paths:
+      - 'security_projects/**'
+      - '.github/workflows/security-labs.yml'
+  pull_request:
+    paths:
+      - 'security_projects/**'
+      - '.github/workflows/security-labs.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r security_projects/detection-lab/requirements.txt
+      - run: python -m unittest discover -s security_projects/detection-lab/tests -v
+      - run: python -m unittest discover -s security_projects/web-security-lab/tests -v

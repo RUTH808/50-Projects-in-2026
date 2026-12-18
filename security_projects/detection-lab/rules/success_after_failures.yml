@@ -1,0 +1,17 @@
+title: Successful Login After Failures
+id: 91c13e46-664d-4a0b-b91d-1375e5765c38
+status: experimental
+description: A successful login follows three failures for the same account and source in ten minutes.
+logsource:
+  category: authentication
+detection:
+  selection:
+    action: login_success
+  condition: selection
+  timeframe: 10m
+x_correlation:
+  type: success_after_failures
+  threshold: 3
+tags:
+  - attack.t1110
+level: high

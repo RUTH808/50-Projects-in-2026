@@ -1,0 +1,77 @@
+[
+  {
+    "rule": "Password Spraying Across Accounts",
+    "rule_id": "3df25bb9-375f-42e8-9c55-9c7d6c1c0331",
+    "severity": "medium",
+    "attack_tags": [
+      "attack.t1110.003"
+    ],
+    "identity": [
+      "203.0.113.10"
+    ],
+    "timestamp": "2026-01-01T12:13:00+00:00",
+    "evidence_event_ids": [
+      "e010",
+      "e011",
+      "e012",
+      "e013"
+    ]
+  },
+  {
+    "rule": "Repeated Authentication Failures",
+    "rule_id": "fd49e1a4-2be5-4a28-9ead-5d84f3f81a22",
+    "severity": "medium",
+    "attack_tags": [
+      "attack.t1110"
+    ],
+    "identity": [
+      "target",
+      "203.0.113.20"
+    ],
+    "timestamp": "2026-01-01T12:24:00+00:00",
+    "evidence_event_ids": [
+      "e020",
+      "e021",
+      "e022",
+      "e023",
+      "e024"
+    ]
+  },
+  {
+    "rule": "Successful Login After Failures",
+    "rule_id": "91c13e46-664d-4a0b-b91d-1375e5765c38",
+    "severity": "high",
+    "attack_tags": [
+      "attack.t1110"
+    ],
+    "identity": [
+      "target",
+      "203.0.113.20"
+    ],
+    "timestamp": "2026-01-01T12:26:00+00:00",
+    "evidence_event_ids": [
+      "e020",
+      "e021",
+      "e022",
+      "e023",
+      "e024",
+      "e025"
+    ]
+  },
+  {
+    "rule": "Privileged Login From New Country",
+    "rule_id": "151dd110-f4e2-46b7-9f44-c44aef9bb207",
+    "severity": "medium",
+    "attack_tags": [
+      "attack.t1078"
+    ],
+    "identity": [
+      "admin",
+      "CA"
+    ],
+    "timestamp": "2026-01-01T12:30:00+00:00",
+    "evidence_event_ids": [
+      "e030"
+    ]
+  }
+]
