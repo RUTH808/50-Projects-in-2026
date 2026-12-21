@@ -1,0 +1,70 @@
+{
+  "scope": "single-process core evaluation; local SQLite and in-memory cache; excludes HTTP",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "users_per_round": 10000,
+  "rounds": 5,
+  "expected_rollout_percent": 25,
+  "observed_rollout_percent": 25.53,
+  "median_uncached_p95_us": 186.04,
+  "median_cached_p95_us": 1.29,
+  "median_uncached_evaluations_per_second": 10870.6,
+  "median_cached_evaluations_per_second": 717856.4,
+  "throughput_ratio_cached_to_uncached": 66.04,
+  "per_round": {
+    "uncached": [
+      {
+        "p95_us": 235.8,
+        "throughput_per_second": 8940.7,
+        "elapsed_seconds": 1.1185
+      },
+      {
+        "p95_us": 211.81,
+        "throughput_per_second": 10222.4,
+        "elapsed_seconds": 0.9782
+      },
+      {
+        "p95_us": 179.43,
+        "throughput_per_second": 11319.1,
+        "elapsed_seconds": 0.8835
+      },
+      {
+        "p95_us": 186.04,
+        "throughput_per_second": 10870.6,
+        "elapsed_seconds": 0.9199
+      },
+      {
+        "p95_us": 185.69,
+        "throughput_per_second": 10915.6,
+        "elapsed_seconds": 0.9161
+      }
+    ],
+    "cached": [
+      {
+        "p95_us": 1.39,
+        "throughput_per_second": 629663.1,
+        "elapsed_seconds": 0.0159
+      },
+      {
+        "p95_us": 1.29,
+        "throughput_per_second": 717856.4,
+        "elapsed_seconds": 0.0139
+      },
+      {
+        "p95_us": 1.36,
+        "throughput_per_second": 573450.2,
+        "elapsed_seconds": 0.0174
+      },
+      {
+        "p95_us": 1.29,
+        "throughput_per_second": 719449.5,
+        "elapsed_seconds": 0.0139
+      },
+      {
+        "p95_us": 1.28,
+        "throughput_per_second": 731169.7,
+        "elapsed_seconds": 0.0137
+      }
+    ]
+  }
+}
